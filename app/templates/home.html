@@ -1,0 +1,174 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="hero">
+    <img src="{% static 'images/homeimg1.avif' %}" alt="Home Image">
+</div>
+
+<section class="best-sellers">
+    <h2>Our Best Sellers</h2>
+
+    <div class="products">
+
+        <!-- Product 1 -->
+        <div class="product-card">
+            <img src="{% static 'images/p1.avif' %}">
+            <h3>Salicylic Acid + LHA 2% Cleanser</h3>
+            <p class="desc">Acne, Breakouts & Oiliness</p>
+            <p class="price">On Sale from ₹284</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+            <img src="{% static 'images/p2.avif' %}">
+            <h3>SPF 50 Sunscreen</h3>
+            <p class="desc">Sun protection, UV damage</p>
+            <p class="price">On Sale from ₹379</p>
+            <button>Select Size</button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+            <img src="{% static 'images/p3.avif' %}">
+            <h3>Salicylic Acid 2% Face Serum</h3>
+            <p class="desc">Acne, Oily Skin, Blackheads</p>
+            <p class="price">On Sale from ₹237</p>
+            <button>Select Size</button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+            <img src="{% static 'images/p4.avif' %}">
+            <h3>Vitamin C 10% Face Serum</h3>
+            <p class="desc">Dullness, Spots & Elasticity</p>
+            <p class="price">On Sale from ₹284</p>
+            <button>Select Size</button>
+        </div>
+
+    </div>
+</section>
+
+<div class="page">
+<img src="{% static 'images/img1.avif' %}">
+</div>
+
+<section class="category-section">
+    <h2>Shop by Category</h2>
+
+    <div class="category-slider">
+
+        <div class="category-card">
+            <img src="{% static 'images/skin.avif' %}">
+            <div class="overlay">Skin Care</div>
+        </div>
+
+        <div class="category-card">
+            <img src="{% static 'images/hair.avif' %}">
+            <div class="overlay">Hair Care</div>
+        </div>
+
+        <div class="category-card">
+            <img src="{% static 'images/body.avif' %}">
+            <div class="overlay">Body Care</div>
+        </div>
+
+        <div class="category-card">
+            <img src="{% static 'images/lip.avif' %}">
+            <div class="overlay">Lip Care</div>
+        </div>
+
+    </div>
+
+    <div class="slider-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+</section>
+
+
+
+<section class="concerns-section">
+    <h2>Shop by Concerns</h2>
+
+    <div class="concerns-slider">
+
+        <div class="concern-card">
+            <img src="{% static 'images/acne.avif' %}">
+            <p>Acne Control</p>
+        </div>
+
+        <div class="concern-card">
+            <img src="{% static 'images/oil.avif' %}">
+            <p>Oiliness</p>
+        </div>
+
+        <div class="concern-card">
+            <img src="{% static 'images/tone.avif' %}">
+            <p>Uneven Tone</p>
+        </div>
+
+        <div class="concern-card">
+            <img src="{% static 'images/wrinkle.avif' %}">
+            <p>Fine Lines & Wrinkles</p>
+        </div>
+
+        <div class="concern-card">
+            <img src="{% static 'images/dull.avif' %}">
+            <p>Dullness</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="product-section">
+    <div class="section-header">
+        <h2>New Launches</h2>
+        <div class="arrows">
+            <span class="arrow" onclick="slideLeft()">&#10094;</span>
+            <span class="arrow" onclick="slideRight()">&#10095;</span>
+        </div>
+    </div>
+
+    <div class="product-slider" id="productSlider">
+
+        <div class="product-card">
+            <img src="{% static 'images/p1.avif' %}">
+            <h3>Vitamin B12 Face Toner</h3>
+            <p>Soothes & Hydrates</p>
+            <div class="price">₹359 <span>₹399</span></div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="{% static 'images/p2.avif' %}">
+            <h3>Multi Repair Serum</h3>
+            <p>Fine Lines & Dullness</p>
+            <div class="price">₹629 <span>₹699</span></div>
+            <button>Add to Cart</button>
+        </div>
+   
+        <div class="product-card">
+            <img src="{% static 'images/p3.avif' %}">
+            <h3>SPF 50 PA++++ Sunscreen</h3>
+            <p>Sun Protection</p>
+            <div class="price">₹379 <span>₹399</span></div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="{% static 'images/p4.avif' %}">
+            <h3>Salicylic Acid Cleanser</h3>
+            <p>Acne Control</p>
+            <div class="price">₹284 <span>₹299</span></div>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+
+{% endblock %}
