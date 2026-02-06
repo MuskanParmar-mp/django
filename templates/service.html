@@ -1,0 +1,196 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Services{% endblock title %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/service.css' %}">
+{% endblock css %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>What We Build for You</h1>
+    <p>
+      From idea to execution — we design, develop and scale digital products
+      that users love and businesses trust.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="section-title">Our Core Services</h2>
+    <p class="section-subtitle">
+      End-to-end digital solutions crafted with performance, security and design in mind.
+    </p>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="service-card text-center">
+          <div class="service-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" width="38">
+          </div>
+          <h5>Web Development</h5>
+          <p>Modern, fast and scalable websites built with clean architecture.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card text-center">
+          <div class="service-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png" width="38">
+          </div>
+          <h5>Mobile App Development</h5>
+          <p>High-performance Android & iOS apps with smooth UX.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card text-center">
+          <div class="service-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="38">
+          </div>
+          <h5>UI / UX Design</h5>
+          <p>Pixel-perfect, user-centric designs that convert.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card text-center">
+          <div class="service-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/263/263142.png" width="38">
+          </div>
+          <h5>E-commerce Solutions</h5>
+          <p>Secure online stores with payments & inventory management.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card text-center">
+          <div class="service-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/4144/4144337.png" width="38">
+          </div>
+          <h5>Cloud & DevOps</h5>
+          <p>Scalable cloud infrastructure with high availability.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card text-center">
+          <div class="service-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/2913/2913132.png" width="38">
+          </div>
+          <h5>Cyber Security</h5>
+          <p>Advanced security solutions to protect data & systems.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title">How We Work</h2>
+    <p class="section-subtitle">
+      A clear and transparent process that keeps you involved at every step.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="process-box text-center">
+          <h5>01. Discover</h5>
+          <p>Understanding your goals and product vision.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="process-box text-center">
+          <h5>02. Design</h5>
+          <p>UX flows, wireframes and visual identity.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="process-box text-center">
+          <h5>03. Develop</h5>
+          <p>Clean, scalable and secure development.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="process-box text-center">
+          <h5>04. Launch</h5>
+          <p>Testing, deployment and long-term support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="section-title">Why Clients Choose Us</h2>
+    <p class="section-subtitle">
+      We focus on results, not just delivery.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-md-4"><div class="why-box">✔ Product-Driven Approach</div></div>
+      <div class="col-md-4"><div class="why-box">✔ Clean & Scalable Code</div></div>
+      <div class="col-md-4"><div class="why-box">✔ On-Time Delivery</div></div>
+      <div class="col-md-4"><div class="why-box">✔ Transparent Communication</div></div>
+      <div class="col-md-4"><div class="why-box">✔ Latest Technologies</div></div>
+      <div class="col-md-4"><div class="why-box">✔ Long-Term Support</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-md-3"><h3>120+</h3><p>Projects</p></div>
+      <div class="col-md-3"><h3>85+</h3><p>Clients</p></div>
+      <div class="col-md-3"><h3>10+</h3><p>Experts</p></div>
+      <div class="col-md-3"><h3>5+</h3><p>Years</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="section-title">Tech Stack</h2>
+    <p class="section-subtitle">
+      Tools and technologies we trust for production-ready products.
+    </p>
+    <div class="tech">
+      <span>Django</span>
+      <span>React</span>
+      <span>Bootstrap</span>
+      <span>JavaScript</span>
+      <span>PostgreSQL</span>
+      <span>AWS</span>
+      <span>Docker</span>
+      <span>Git</span>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <h2>Have an Idea?</h2>
+    <p class="mb-4">Let’s turn it into a real, scalable product.</p>
+    <a href="{% url 'contact' %}" class="btn btn-light btn-lg">Start a Project</a>
+  </div>
+</section>
+
+{% endblock content %}
+
+{% block js %}{% endblock js %}

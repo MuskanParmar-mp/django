@@ -1,0 +1,141 @@
+/* ---------- HERO ---------- */
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: #fff;
+  padding: 90px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-top: 10px;
+}
+
+/* ---------- SECTION TITLES ---------- */
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #6c757d;
+  margin-bottom: 40px;
+}
+
+/* ---------- ABOUT IMAGE ---------- */
+.about-img img {
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ---------- MISSION / VISION ---------- */
+.mission-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  height: 100%;
+  transition: 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.mission-box:hover {
+  transform: translateY(-8px);
+}
+
+/* ---------- VALUES ---------- */
+.value-box {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.value-box:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* ---------- COUNTER ---------- */
+.counter {
+  background: linear-gradient(135deg, #6610f2, #0d6efd);
+  color: #fff;
+  padding: 70px 0;
+}
+
+.counter h3 {
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+.counter p {
+  opacity: 0.9;
+}
+
+/* ---------- TEAM ---------- */
+.team-box {
+  background: #fff;
+  border-radius: 18px;
+  padding: 25px;
+  transition: 0.3s;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.team-box:hover {
+  transform: translateY(-10px);
+}
+
+.team-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* ---------- FAQ ---------- */
+.accordion-button {
+  font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: #fff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+.cta p {
+  opacity: 0.9;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}

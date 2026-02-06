@@ -1,0 +1,133 @@
+/* ---------- HERO ---------- */
+.home-hero {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: #fff;
+  padding: 90px 0;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.hero-title span {
+  color: #ffd43b;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin: 20px 0 30px;
+}
+
+.hero-img {
+  max-width: 100%;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+/* ---------- SERVICES ---------- */
+.home-services {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.section-subtitle {
+  color: #6c757d;
+}
+
+.service-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.service-box img {
+  width: 80px;
+  margin-bottom: 20px;
+}
+
+.service-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ---------- WHY US ---------- */
+.why-us {
+  padding: 80px 0;
+}
+
+.section-img {
+  max-width: 100%;
+}
+
+.why-list {
+  list-style: none;
+  padding: 0;
+}
+
+.why-list li {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* ---------- PROCESS ---------- */
+.process {
+  background: #f8f9fa;
+  padding: 80px 0;
+}
+
+.process-step {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.3s;
+  height: 100%;
+}
+
+.process-step span {
+  display: inline-block;
+  background: #0d6efd;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.process-step:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* ---------- CTA ---------- */
+.home-cta {
+  background: linear-gradient(135deg, #6610f2, #0d6efd);
+  color: #fff;
+  padding: 80px 0;
+}
+
+.home-cta h2 {
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+.home-cta p {
+  opacity: 0.9;
+  margin-bottom: 30px;
+}

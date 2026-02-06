@@ -1,0 +1,158 @@
+/* =========================
+   SERVICE PAGE – MODERN UI
+========================= */
+
+body {
+  background: #f8f9fc;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  color: #fff;
+  padding: 90px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 15px auto 0;
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* SECTION HEADINGS */
+.section-title {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #6c757d;
+  margin-bottom: 50px;
+}
+
+/* SERVICE CARDS */
+.service-card {
+  background: #fff;
+  padding: 35px 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.service-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  background: #fff4e6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-card h5 {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* PROCESS SECTION */
+.process-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.process-box:hover {
+  transform: translateY(-8px);
+}
+
+.process-box h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* WHY CHOOSE US */
+.why-box {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  padding: 22px;
+  text-align: center;
+  border-radius: 30px;
+  font-weight: 500;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* STATS */
+.stats {
+  background: #111827;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.stats h3 {
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.stats p {
+  opacity: 0.85;
+}
+
+/* TECHNOLOGIES */
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.tech span {
+  background: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 500;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* CTA */
+.cta {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: #fff;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.cta h2 {
+  font-weight: 700;
+}
+
+.cta a {
+  border-radius: 30px;
+  padding: 12px 35px;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}

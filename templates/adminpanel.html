@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Admin Dashboard{% endblock title %}
+
+{% block css %}
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/adminpanel.css' %}">
+{% endblock css %}
+
+{% block content %}
+
+<div class="nx-dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="nx-sidebar">
+    <div class="nx-logo">NEXORA</div>
+
+    <nav class="nx-nav">
+      <a href="?" class="nx-nav-item active">
+        <span class="material-icons-outlined">dashboard</span>
+      </a>
+      <a href="#" class="nx-nav-item">
+        <span class="material-icons-outlined">analytics</span>
+      </a>
+      <a href="#" class="nx-nav-item">
+        <span class="material-icons-outlined">settings</span>
+      </a>
+    </nav>
+  </aside>
+
+  <!-- RIGHT AREA -->
+  <div class="nx-main">
+
+    <!-- ACTION PANEL -->
+    <section class="nx-actions">
+      <h4>Management</h4>
+
+      <a href="{% url 'add_employee' %}" class="nx-btn">
+        <span class="material-icons-outlined">person_add</span> Add Employee
+      </a>
+
+      <a href="{% url 'all_employees' %}" class="nx-btn">
+        <span class="material-icons-outlined">groups</span> All Employees
+      </a>
+
+      <a href="{% url 'add_department' %}" class="nx-btn">
+        <span class="material-icons-outlined">domain</span> Add Department
+      </a>
+
+      <a href="{% url 'all_departments' %}" class="nx-btn">
+        <span class="material-icons-outlined">account_tree</span> All Departments
+      </a>
+
+      <h4 class="mt">Reports</h4>
+
+      <a href="{% url 'emp_query' %}" class="nx-btn">
+        <span class="material-icons-outlined">description</span> Employee Queries
+      </a>
+
+      <a href="{% url 'logout' %}" class="nx-btn danger">
+        <span class="material-icons-outlined">logout</span> Logout
+      </a>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="nx-content">
+
+      {% if add_department %}
+      <div class="nx-card">
+        <h2>Add Department</h2>
+        <form method="POST" action="{% url 'd_data' %}">
+          {% csrf_token %}
+          <input type="text" name="d_name" placeholder="Department Name" required>
+          <input type="text" name="d_head" placeholder="Department Head" required>
+          <button>Create Department</button>
+        </form>
+      </div>
+
+      {% elif all_department %}
+      <div class="nx-card">
+        <h2>Departments</h2>
+        <table>
+          <tr><th>#</th><th>Name</th><th>Head</th></tr>
+          {% for i in depdata %}
+          <tr>
+            <td>{{ forloop.counter }}</td>
+            <td>{{ i.d_name }}</td>
+            <td>{{ i.d_head }}</td>
+          </tr>
+          {% endfor %}
+        </table>
+      </div>
+
+      {% elif all_employees %}
+      <div class="nx-card">
+        <h2>Employees</h2>
+        <table>
+          <tr><th>#</th><th>Name</th><th>Email</th><th>Contact</th><th>Department</th></tr>
+          {% for i in data1 %}
+          <tr>
+            <td>{{ forloop.counter }}</td>
+            <td>{{ i.name }}</td>
+            <td>{{ i.email }}</td>
+            <td>{{ i.contact }}</td>
+            <td>{{ i.department }}</td>
+          </tr>
+          {% endfor %}
+        </table>
+      </div>
+
+      {% else %}
+      <!-- DASHBOARD STATS -->
+      <div class="nx-stats">
+        <div class="nx-stat">
+          <h1>452</h1><p>Employees</p>
+        </div>
+        <div class="nx-stat">
+          <h1>12</h1><p>Departments</p>
+        </div>
+        <div class="nx-stat">
+          <h1>08</h1><p>On Leave</p>
+        </div>
+        <div class="nx-stat">
+          <h1>15</h1><p>Pending Tasks</p>
+        </div>
+      </div>
+      {% endif %}
+
+    </section>
+  </div>
+</div>
+
+{% endblock content %}

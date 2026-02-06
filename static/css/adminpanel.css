@@ -1,0 +1,279 @@
+/* =========================
+   NEXORA ADMIN THEME
+========================= */
+
+:root {
+  --bg-main: linear-gradient(135deg, #0f172a, #020617);
+  --bg-soft: rgba(255, 255, 255, 0.08);
+  --bg-card: rgba(255, 255, 255, 0.12);
+  --border-glass: rgba(255, 255, 255, 0.18);
+  --accent: #6366f1;
+  --accent-hover: #4f46e5;
+  --danger: #ef4444;
+  --text-light: #e5e7eb;
+  --text-muted: #94a3b8;
+  --radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-main);
+  color: var(--text-light);
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.nx-dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.nx-sidebar {
+  width: 90px;
+  background: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(12px);
+  border-right: 1px solid var(--border-glass);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.nx-logo {
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 14px;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.nx-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.nx-nav-item {
+  color: var(--text-muted);
+  font-size: 26px;
+  transition: 0.3s;
+}
+
+.nx-nav-item:hover,
+.nx-nav-item.active {
+  color: white;
+  transform: scale(1.15);
+}
+
+/* =========================
+   MAIN AREA
+========================= */
+
+.nx-main {
+  display: flex;
+  flex: 1;
+  padding: 25px;
+  gap: 25px;
+}
+
+/* =========================
+   ACTION PANEL
+========================= */
+
+.nx-actions {
+  width: 280px;
+  background: var(--bg-soft);
+  backdrop-filter: blur(18px);
+  border-radius: var(--radius);
+  padding: 28px;
+  border: 1px solid var(--border-glass);
+}
+
+.nx-actions h4 {
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  margin-bottom: 16px;
+  color: var(--text-muted);
+}
+
+.nx-actions .mt {
+  margin-top: 30px;
+}
+
+/* BUTTONS */
+
+.nx-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background: var(--bg-card);
+  border-radius: 14px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nx-btn span {
+  font-size: 22px;
+}
+
+.nx-btn:hover {
+  background: var(--accent);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.5);
+  transform: translateX(6px);
+}
+
+.nx-btn.danger {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fecaca;
+}
+
+.nx-btn.danger:hover {
+  background: var(--danger);
+  color: white;
+}
+
+/* =========================
+   CONTENT AREA
+========================= */
+
+.nx-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.nx-card {
+  background: var(--bg-soft);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius);
+  padding: 35px;
+  margin-bottom: 30px;
+}
+
+.nx-card h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   FORMS
+========================= */
+
+.nx-card input,
+.nx-card select,
+.nx-card textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  outline: none;
+}
+
+.nx-card input::placeholder {
+  color: #cbd5f5;
+}
+
+.nx-card button {
+  background: var(--accent);
+  border: none;
+  padding: 14px 40px;
+  border-radius: 14px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nx-card button:hover {
+  background: var(--accent-hover);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.6);
+}
+
+/* =========================
+   TABLES
+========================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  text-align: left;
+  padding: 14px;
+  font-size: 14px;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-glass);
+}
+
+table td {
+  padding: 14px;
+  border-bottom: 1px solid var(--border-glass);
+}
+
+table tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* =========================
+   STATS
+========================= */
+
+.nx-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.nx-stat {
+  background: var(--bg-soft);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius);
+  padding: 30px;
+  text-align: center;
+}
+
+.nx-stat h1 {
+  font-size: 42px;
+  margin: 0;
+}
+
+.nx-stat p {
+  margin-top: 8px;
+  color: var(--text-muted);
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 10px;
+}

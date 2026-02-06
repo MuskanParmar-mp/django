@@ -1,0 +1,136 @@
+/* =========================
+   CONTACT PAGE – MODERN UI
+========================= */
+
+body {
+  background: #f7f9fc;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  padding: 90px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 15px auto 0;
+  opacity: 0.95;
+}
+
+/* SECTION TITLES */
+.section-title {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #6c757d;
+  margin-bottom: 50px;
+}
+
+/* CONTACT CARD */
+.contact-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+}
+
+/* FORM */
+.contact-card input,
+.contact-card textarea {
+  border-radius: 12px;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+}
+
+.contact-card input:focus,
+.contact-card textarea:focus {
+  box-shadow: none;
+  border-color: #2575fc;
+}
+
+.contact-card button {
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+/* CONTACT INFO */
+.contact-info {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.contact-info img {
+  border-radius: 14px;
+}
+
+.contact-info h5 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+/* SUPPORT CARDS */
+.contact-card.text-center h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* OFFICE BOX */
+.contact-card {
+  text-align: center;
+  font-weight: 500;
+}
+
+/* FAQ */
+.accordion-button {
+  border-radius: 12px !important;
+  font-weight: 500;
+}
+
+.accordion-item {
+  border: none;
+  margin-bottom: 15px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* MAP */
+.map-box iframe {
+  width: 100%;
+  height: 380px;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* NEWSLETTER */
+.contact-card.text-center input {
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
