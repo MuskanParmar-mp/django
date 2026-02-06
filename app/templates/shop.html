@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="collections-page">
+
+    <h1 class="collections-title">Collections</h1>
+
+    <div class="collections-grid">
+
+        <div class="collection-card">
+            <img src="{% static 'images/p1.avif' %}">
+            <p>Bath & Body</p>
+        </div>
+
+        <div class="collection-card">
+            <img src="{% static 'images/p2.avif' %}">
+            <p>Skin</p>
+        </div>
+
+        <div class="collection-card">
+            <img src="{% static 'images/p3.avif' %}">
+            <p>Hair</p>
+        </div>
+
+        <div class="collection-card">
+            <img src="{% static 'images/p4.avif' %}">
+            <p>Lip</p>
+        </div>
+
+        <div class="collection-card">
+            <img src="{% static 'images/p1.avif' %}">
+            <p>Best Sellers</p>
+        </div>
+
+        <div class="collection-card">
+            <img src="{% static 'images/p2.avif' %}">
+            <p>New Launches</p>
+        </div>
+
+        <div class="collection-card">
+            <img src="{% static 'images/p3.avif' %}">
+            <p>All Products</p>
+        </div>
+
+    </div>
+
+</div>
+{% endblock %}

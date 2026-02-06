@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 __pycache__/
 *.pyc
 .env
@@ -5,3 +6,19 @@ db.sqlite3
 env/
 venv/
 .vscode/
+=======
+# Python
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+.env
+
+# Virtual Env
+env/
+venv/
+
+# VS Code
+.vscode/
+>>>>>>> 4616c89fe65a1764b97130e2e395f2651edf5c30

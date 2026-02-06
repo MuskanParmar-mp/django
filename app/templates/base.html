@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Minimal</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Minimal</div>
+
+    <ul class="nav-links">
+        <li><a href="{% url 'shop' %}">Shop</a></li>
+        <li>Best Sellers</li>
+        <li> Baby Care</li>
+        <li>Skin Care</li>
+        <li>Hair Care</li>
+        <li>Track Order</li>
+    </ul>
+
+    <div class="auth-buttons">
+    <a href="{% url 'login' %}" class="btn login-btn">Login</a>
+    <a href="{% url 'register' %}" class="btn register-btn">Register</a>
+</div>
+
+</nav>
+
+{% block content %}{% endblock %}
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h4>Company Overview</h4>
+            <p>About Us</p>
+            <p>Our Values</p>
+            <p>Privacy Notice</p>
+            <p>Terms & Conditions</p>
+            <p>Disclaimer</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <p>FAQs</p>
+            <p>Shipping Policy</p>
+            <p>Return Policy</p>
+            <p>Track Order</p>
+            <p>Help Center</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>Email: help@minimal.com</p>
+            <p>Support: support@minimal.com</p>
+            <div class="socials">
+                <span>FB</span>
+                <span>IG</span>
+                <span>YT</span>
+        </div>  
+         
+
+
+</body>
+</html>

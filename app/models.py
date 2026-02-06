@@ -1,6 +1,7 @@
 from django.db import models
 
 # Create your models here.
+<<<<<<< HEAD
 
 class Student(models.Model):
    email=models.CharField(max_length=10)
@@ -33,3 +34,5 @@ class Query(models.Model):
    Admin_replay=models.CharField( max_length=250)
       
    
+=======
+>>>>>>> 4616c89fe65a1764b97130e2e395f2651edf5c30
