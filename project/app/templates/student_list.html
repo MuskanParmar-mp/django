@@ -1,0 +1,67 @@
+{% comment %} <h2>Student List</h2>
+
+<form method="get">
+    <input type="text" name="search" placeholder="Search student">
+    <button type="submit">Search</button>
+</form>
+
+<br>
+
+<a href="/add/">Add New Student</a>
+
+<br><br>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Age</th>
+        <th>Action</th>
+    </tr>
+
+    {% for student in students %}
+    <tr>
+        <td>{{ student.name }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.age }}</td>
+        <td>
+           
+            <a href="/edit/{{ student.id }}/">Edit</a> |
+             <a href="/delete/{{ student.id }}/">Delete</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table> {% endcomment %}
+
+
+<h2>Students</h2>
+
+<form method="get">
+    <input type="text" name="search" placeholder="Search Student">
+    <button type="submit">Search</button>
+</form>
+
+<a href="/add/">➕ Add Student</a>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Select</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Age</th>
+        <th>Action</th>
+    </tr>
+
+    {% for student in students %}
+    <tr>
+        <td><input type="checkbox"></td>
+        <td>{{ student.name }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.age }}</td>
+        <td>
+            <a href="/edit/{{ student.id }}/">Edit</a> |
+            <a href="/delete/{{ student.id }}/">Delete</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>

@@ -1,0 +1,40 @@
+{% comment %} <h2>Add Student</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    Name:
+    <input type="text" name="name" required><br><br>
+
+    Email:
+    <input type="email" name="email" required><br><br>
+
+    Age:
+    <input type="number" name="age" required><br><br>
+
+    <button type="submit">Add Student</button>
+</form>
+
+<br>
+<a href="/">View Students</a> {% endcomment %}
+
+
+
+<h2>{% if student %}Edit{% else %}Add{% endif %} Student</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    <input type="text" name="name" placeholder="Name"
+           value="{{ student.name|default:'' }}"><br><br>
+
+    <input type="email" name="email" placeholder="Email"
+           value="{{ student.email|default:'' }}"><br><br>
+
+    <input type="number" name="age" placeholder="Age"
+           value="{{ student.age|default:'' }}"><br><br>
+
+    <button type="submit">Save</button>
+</form>
+
+<a href="/">⬅ Back</a>

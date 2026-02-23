@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Student</title>
+</head>
+<body>
+
+<h2>Edit Student</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    <input type="text" name="name" value="{{ student.name }}"><br><br>
+
+    <input type="email" name="email" value="{{ student.email }}"><br><br>
+
+    <input type="number" name="age" value="{{ student.age }}"><br><br>
+
+    <button type="submit">Update Student</button>
+</form>
+
+<a href="/">Back to List</a>
+
+</body>
+</html>
